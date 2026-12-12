@@ -1,0 +1,8 @@
+{
+  "folders": [
+    { "path": "../../bar-spa" },
+    { "path": "../../e2e-playwright" },
+    { "path": "../../ai-factory" }
+  ],
+  "settings": {}
+}
