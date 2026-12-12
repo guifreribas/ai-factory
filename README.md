@@ -1,4 +1,4 @@
-# ai-factory · De ticket de Jira a PR con un agente generalista y skills
+# AI Factory · De ticket de Jira a PR con un agente generalista y skills
 
 Flujo de trabajo para GitHub Copilot en VS Code que lleva un ticket de Jira desde el análisis hasta el borrador de pull request en SPAs Angular con tests E2E en Playwright.
 
